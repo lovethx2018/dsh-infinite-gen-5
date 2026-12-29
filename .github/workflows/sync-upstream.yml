@@ -1,0 +1,36 @@
+# 自动把上游 Minglink/dsh-infinite-gen-5 的最新提交同步到本项目（复刻）
+name: Sync fork with upstream
+
+on:
+  schedule:
+    - cron: "17 3 * * *"      # 每天 03:17 UTC（北京时间 11:17）自动检查一次
+  workflow_dispatch:            # 也可以在 Actions 页面手动点击运行
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout fork
+        uses: actions/checkout@v4
+        with:
+          ref: master
+          fetch-depth: 0
+
+      - name: Add upstream & fetch
+        run: |
+          git remote add upstream https://github.com/Minglink/dsh-infinite-gen-5.git || true
+          git fetch upstream --prune --tags
+
+      - name: Fast-forward master to upstream/master
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout master
+          git merge --ff-only upstream/master || {
+            echo "::warning::不是快进合并（master 上有自己的提交），改为普通 merge；如冲突则本次失败，需要手动处理"
+            git merge --no-edit upstream/master
+          }
+          git push origin master
