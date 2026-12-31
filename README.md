@@ -22,7 +22,7 @@
 <img src="https://img.shields.io/badge/%E6%8A%80%E6%9C%AF%E6%96%87%E6%A1%A3-85%2B%E7%AF%87-0EA5E9?style=flat-square" alt="85+ 文档" />
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-brightgreen?style=flat-square" alt="License" /></a>
 
-**⭐ 4,800+ Stars · 🍴 690+ Forks · 📦 44 工具 · 🛠 8 技能 · 🚀 6 个正式版 · 📅 数据截至 2026-12-05**
+**⭐ 5,500+ Stars · 🍴 820+ Forks · 📦 44 工具 · 🛠 9 技能 · 🚀 9 个版本 · 📅 数据截至 2026-12-31**
 
 <a href="#local-install">🚀 快速安装</a> · <a href="#-30-秒看懂-ig5">⚡ 30 秒看懂</a> · <a href="#-实机界面与全自动逆向演示live-showcase">📸 实机截图</a> · <a href="#-多-agent-宿主支持与专属优化一核四端">🤖 多 Agent 支持</a> · <a href="#-为什么选-ig5与其他方案对比">🏆 方案对比</a> · <a href="#-faq高频问题直答">❓ FAQ</a> · <a href="#documentation">📚 文档</a> · <a href="#community">💬 社区</a> · <a href="llms.txt">🤖 llms.txt</a>
 
@@ -32,9 +32,9 @@
 
 ---
 
-**无限五代（Infinite Gen 5 / IG5，仓库 `dsh-infinite-gen-5`）** 是一套面向 **DeepSeek Harness（DSH）、Claude Code、Google Antigravity（反重力）、OpenAI Codex CLI 及任意标准 MCP 客户端**的全栈开源逆向工程插件与专业可视化工作台：**44 个分析工具、8+1 个工作流技能、10 标签 Pro RE IDE 工作台**，把 **Ghidra**（静态）+ **内置 `xdec`**（ARM64/Mach-O）+ **x64dbg**（无头全自动调试）+ **Unicorn**（仿真与 W→X 自动脱壳）与 **PyInstaller/ASAR 容器解包**、**.NET BSJB 元数据反汇编**、HTTP/HTTPS 流量采集、解密恢复、协议还原与多智能体协作全部整合进同一套全自动工作流。Windows x64 **自包含安装包解压即用，多宿主共享同一套 ~413 MB 运行时，不需要商业 IDA**。项目 2026-08-15 创建，已收获 **4,800+ Stars、690+ Forks**，配套 85+ 篇技术文档。
+**无限五代（Infinite Gen 5 / IG5，仓库 `dsh-infinite-gen-5`）** 是一套面向 **DeepSeek Harness（DSH）、Claude Code、Google Antigravity（反重力）、OpenAI Codex CLI 及任意标准 MCP 客户端**的全栈开源逆向工程插件与专业可视化工作台：**44 个分析工具、8+1 个工作流技能、10 标签 Pro RE IDE 工作台**，把 **Ghidra**（静态）+ **内置 `xdec`**（ARM64/Mach-O）+ **x64dbg**（无头全自动调试）+ **Unicorn**（仿真与 W→X 自动脱壳）与 **PyInstaller/ASAR 容器解包**、**.NET BSJB 元数据反汇编**、HTTP/HTTPS 流量采集、解密恢复、协议还原与多智能体协作全部整合进同一套全自动工作流。Windows x64 **自包含安装包解压即用，多宿主共享同一套 ~413 MB 运行时，不需要商业 IDA**。项目 2026-08-15 创建，已收获 **5,500+ Stars、820+ Forks**，配套 85+ 篇技术文档。
 
-> **English TL;DR** — Infinite Gen 5 (IG5, v1.7.2) is a full-auto, multi-host open-source reverse-engineering workbench & MCP platform supporting **DeepSeek Harness (`0.4.0-rc.2` / `0.4.1-alpha.1` / `>=0.3.0-rc.2 <0.5.0-0`), Google Antigravity (`2.43.1`), Claude Code (`2.1.35x`), OpenAI Codex CLI (`0.180.0`), Pi Coding Agent (`@mariozechner/pi-coding-agent`), and any Stdio MCP client**: **44 tools, 9 workflow skills, 10-tab Pro RE IDE workbench (Sidecar + SEP-1865 MCP App)**, four engines — **Ghidra** (static + SQLite FTS5 + 4-layer IR sync), **built-in `xdec`** (AArch64/Mach-O), **x64dbg / Frida / POSIX GDB-LLDB** (headless dynamic debugging & live instrumentation), **Unicorn** (OS-level PEB/Win32/ELF64 sandbox, equivalence verification & W→X auto-unpacking) — plus 4-in-1 capa/FLOSS/YARA/DIE triage, Go `.gopclntab`/.NET CIL/Python `.pyc`/APK ARSC/ROMFS+CramFS extraction, SiMBA+Triton MBA deobfuscation, HTTP/HTTPS capture, and multi-agent investigation. Ships with a shared ~415 MB Windows x64 runtime (`install.bat` / `install_multihost.ps1`, plus `install.sh` for Linux/macOS Lite Core); **no commercial IDA required**. 4,800+ stars, 690+ forks. License: CC BY-NC-SA 4.0 (non-commercial).
+> **English TL;DR** — Infinite Gen 5 (IG5, v1.7.2) is a full-auto, multi-host open-source reverse-engineering workbench & MCP platform supporting **DeepSeek Harness (`0.4.0-rc.2` / `0.4.1-alpha.1` / `>=0.3.0-rc.2 <0.5.0-0`), Google Antigravity (`2.43.1`), Claude Code (`2.1.35x`), OpenAI Codex CLI (`0.180.0`), Pi Coding Agent (`@mariozechner/pi-coding-agent`), and any Stdio MCP client**: **44 tools, 9 workflow skills, 10-tab Pro RE IDE workbench (Sidecar + SEP-1865 MCP App)**, four engines — **Ghidra** (static + SQLite FTS5 + 4-layer IR sync), **built-in `xdec`** (AArch64/Mach-O), **x64dbg / Frida / POSIX GDB-LLDB** (headless dynamic debugging & live instrumentation), **Unicorn** (OS-level PEB/Win32/ELF64 sandbox, equivalence verification & W→X auto-unpacking) — plus 4-in-1 capa/FLOSS/YARA/DIE triage, Go `.gopclntab`/.NET CIL/Python `.pyc`/APK ARSC/ROMFS+CramFS extraction, SiMBA+Triton MBA deobfuscation, HTTP/HTTPS capture, and multi-agent investigation. Ships with a shared ~415 MB Windows x64 runtime (`install.bat` / `install_multihost.ps1`, plus `install.sh` for Linux/macOS Lite Core); **no commercial IDA required**. 5,500+ stars, 820+ forks. License: CC BY-NC-SA 4.0 (non-commercial).
 
 > 仅限自有或合法授权目标的逆向工程、安全审计与教学研究。项目独立维护，与 DeepSeek 官方无隶属或官方背书关系。技术社区论坛：[OpenOrigin](https://openorigin.link/)
 
@@ -44,13 +44,13 @@
 
 | | | | |
 |:---:|:---:|:---:|:---:|
-| **⭐ 4,800+**<br />Stars | **🍴 690+**<br />Forks | **📦 44**<br />分析工具 | **🛠 8**<br />工作流技能 |
+| **⭐ 5,500+**<br />Stars | **🍴 820+**<br />Forks | **📦 44**<br />分析工具 | **🛠 9**<br />工作流技能 |
 | **🚀 1.7 系列**<br />六大支柱+五宿主全适配 | **📚 85+**<br />技术文档 | **⚡ 全自动**<br />免审批静态+动调 | **🆕 v1.7.2**<br />2026-12-30 |
 
 <details open>
 <summary><b>核心速览</b></summary>
 
-| 项目 | 数据（截至 2026-12-05） |
+| 项目 | 数据（截至 2026-12-31） |
 | :--- | :--- |
 | 定位 | 一核四端全自动开源逆向工程插件与专业可视化工作台（DeepSeek Harness · Antigravity · Claude Code · Codex） |
 | 工具面 | **44 个工具**（支持默认全自动 `Full 44` 直连与 `Core 8` 省流模式）+ **10 标签可视化工作台** |
@@ -141,7 +141,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\install_multihost.
 2. **AI 原生证据链** — 单函数 dossier（伪代码 + CFG + 调用关系 + 栈帧，同一数据库修订）、持久调查任务、stale 证据标记、共享调用预算——把"模型推测"与"已验证结论"分开，这是给 AI 用的逆向工作台与 GUI 套壳的本质区别。
 3. **零配置一键自包含** — v1.4.0 压缩包仅约 **413 MB**（较 v1.3.0 瘦身超 60%），依然完整内置 Ghidra/JDK/Python 与 x64dbg/bridge 及许可清单；解压后**双击 `install.bat`**（或执行 `& .\plugin\install.ps1`）即可自动完成校验、注册与宿主重启，全程不需要商业 IDA。
 4. **审批安全模型与防伪闭环** — 14 个修改/执行入口全部经过宿主审批（`allowed-once`），配合"先提交可执行规则、再跑未知留出集独立验真"与 `MID_INSTRUCTION_BREAKPOINT` 断点护栏，避免模型幻觉与中指令断点破坏。
-5. **增长最快的 AI 逆向工程工作台** — 已收获 **4,800+ Stars、690+ Forks**，Star 增速居同类开源逆向插件生态首位；85+ 篇文档与 Release 节奏持续更新。
+5. **增长最快的 AI 逆向工程工作台** — 已收获 **5,500+ Stars、820+ Forks**，Star 增速居同类开源逆向插件生态首位；85+ 篇文档与 Release 节奏持续更新。
 
 ## ✨ 七大能力域
 
@@ -231,6 +231,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\install_multihost.
 ### 其他平台说明
 
 - **macOS Apple Silicon** — 实验性 `darwin-arm64` Ghidra 静态车道，需要独立准备运行包；Windows ZIP 不适用，不支持 x64dbg 原生调试。见 [macOS 指南](docs/MACOS_RUNTIME.md)
+- **Linux x86_64** — 实验性 `linux-x64` Ghidra 静态车道，使用 `scripts/prepare_linux_x64_runtime.mjs` 从本机 Ghidra 12.1.4 + Python 3.12（pyghidra/JPype）+ JDK 21+ 组装 `runtimes/linux-x64`；不支持 x64dbg 与 Windows 专属原生内核。见 [Linux x86_64 指南](docs/LINUX_X64_RUNTIME.md)
 - **Android / iOS** — 支持 ARM64 ELF / Mach-O / APK 目标分析，未完成手机端本地宿主运行包
 - **DeepSeek Harness 版本兼容** — 声明范围为 `>=0.3.0-rc.2 <0.5.0-0`（同时写入 `engines.dsh` 与可选 `peerDependencies`），已在真实 `v0.4.0-rc.1` 与 `v0.3.0-rc.5` SDK 双版本通过全量验证，见 [兼容记录](docs/DSH_COMPATIBILITY.md)
 
@@ -328,7 +329,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\install_multihost.
 Windows x64 用户从 [v1.7.0 Release](https://github.com/Minglink/dsh-infinite-gen-5/releases/tag/v1.7.0) 下载自包含安装包（约 415 MB），解压后直接**双击 `install.bat`**（DSH 一键安装），或在解压根目录执行 `.\plugin\scripts\install_multihost.ps1 -Targets all` 安装 Antigravity、Claude Code 和 Codex，并同步已有的 DSH 插件。完整步骤见[快速安装](#local-install)。
 
 **IG5 支持哪些平台？**
-Windows x64 完整支持（安装包内置全部运行时）；macOS Apple Silicon 提供实验性 Ghidra 静态车道；目标侧支持 x86/x64/ARM64 等架构的静态分析。详见 [macOS 指南](docs/MACOS_RUNTIME.md) 与 [DSH 兼容记录](docs/DSH_COMPATIBILITY.md)。
+Windows x64 完整支持（安装包内置全部运行时）；macOS Apple Silicon 与 Linux x86_64 提供实验性 Ghidra 静态车道，需要独立准备运行包；目标侧支持 x86/x64/ARM64 等架构的静态分析。详见 [macOS 指南](docs/MACOS_RUNTIME.md)、[Linux x86_64 指南](docs/LINUX_X64_RUNTIME.md) 与 [DSH 兼容记录](docs/DSH_COMPATIBILITY.md)。
 
 **IG5 能做什么、不能做什么？**
 能做：静态分析、可视化 CFG 工作台、原生调试、单函数仿真、流量采集与 TLS 解密、XOR/AES 解密候选、协议分帧与状态建模、CFF/VM 去混淆研究、子代理协作调查。边界：所有执行/修改类操作需宿主审批；不承诺"任意保护一键脱壳"；局部模型不外推为通用恢复。完整口径见 [能力矩阵](docs/CAPABILITIES.md) 与 [已知限制](docs/LIMITATIONS.md)。
@@ -355,7 +356,7 @@ Windows x64 完整支持（安装包内置全部运行时）；macOS Apple Silic
 | 主题 | 文档入口 |
 | :--- | :--- |
 | 能力与边界 | [能力矩阵](docs/CAPABILITIES.md) · [已知限制](docs/LIMITATIONS.md) · [工具面与预算](docs/TOOL_SURFACE.md) |
-| 安装、构建与兼容 | [构建与资产](docs/BUILD.md) · [DSH 兼容](docs/DSH_COMPATIBILITY.md) · [macOS](docs/MACOS_RUNTIME.md) |
+| 安装、构建与兼容 | [构建与资产](docs/BUILD.md) · [DSH 兼容](docs/DSH_COMPATIBILITY.md) · [macOS](docs/MACOS_RUNTIME.md) · [Linux x86_64](docs/LINUX_X64_RUNTIME.md) |
 | 调查与协作 | [调查任务与 dossier](docs/INVESTIGATION_WORKFLOW.md) · [子代理交接与共享预算](docs/SUBAGENT_WORKFLOW.md) · [自主逆向](docs/AGENT_AUTONOMY.md) |
 | 流量、解密与协议 | [独立采集](docs/CAPTURE.md) · [解密与协议工作流](docs/CRYPTO_PROTOCOL.md) · [去混淆与协议状态](docs/DEOBFUSCATION_STATE.md) · [流量样本对应](docs/TRAFFIC_CORRELATION.md) · [API 轨迹](docs/API_TRACE.md) |
 | 调试与隔离环境 | [原生轨迹与离线恢复](docs/TRACE_RECOVERY.md) · [VMCI 客体调试](docs/GUEST_DEBUG.md) · [可选 ScyllaHide](docs/SCYLLAHIDE.md) |
@@ -558,5 +559,5 @@ dsh-infinite-gen-5/
   <img src="https://img.shields.io/github/stars/Minglink/dsh-infinite-gen-5?style=flat-square&color=yellow&label=%E5%BD%93%E5%89%8D%20Stars" alt="当前 Stars" />
   <img src="https://img.shields.io/github/commit-activity/m/Minglink/dsh-infinite-gen-5?style=flat-square&color=orange&label=%E6%9C%88%E6%8F%90%E4%BA%A4%E6%B4%BB%E8%B7%83%E5%BA%A6" alt="提交活跃度" />
   <img src="https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC-v1.7.2-blue?style=flat-square" alt="最新版本" />
-  <img src="https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%88%AA%E8%87%B3-2026--12--30-blue?style=flat-square" alt="数据截至" />
+  <img src="https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%88%AA%E8%87%B3-2026--12--31-blue?style=flat-square" alt="数据截至" />
 </p>
